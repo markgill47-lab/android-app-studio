@@ -1,0 +1,23 @@
+{
+  "note": "The shop opens after every won hand. Prices are in coins.",
+  "shelves": { "tiles": 3, "upgrades": 2, "modifiers": 2 },
+  "maxModifiers": 5,
+  "minBag": 30,
+  "reroll": { "first": 2, "step": 1 },
+  "tile": { "basePrice": 3, "pricePerValue": 0.5 },
+  "blank": { "chance": 0.12, "price": 9 },
+  "polish": { "chance": 0.25, "amount": 2, "price": 4 },
+  "gild": { "chance": 0.2, "amount": 1, "price": 5 },
+  "sellTile": { "perValue": 0.5, "minimum": 1 },
+  "levelUp": { "basePrice": 3, "pricePerLevel": 2 },
+  "playerValue": {
+    "chance": 0.1,
+    "price": 10,
+    "options": [
+      { "key": "rackSize", "name": "Bigger Rack", "text": "+1 tile on every rack", "max": 9 },
+      { "key": "redrawsPerHand", "name": "Fresh Start", "text": "+1 full redraw per hand", "max": 3 },
+      { "key": "discardsPerRack", "name": "Second Look", "text": "+1 discard per rack", "max": 3 }
+    ]
+  },
+  "modifierSellFraction": 0.5
+}

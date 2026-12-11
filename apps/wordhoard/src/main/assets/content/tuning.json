@@ -3,7 +3,8 @@
   "player": {
     "rackSize": 7,
     "redrawsPerHand": 1,
-    "discardsPerRack": 1
+    "discardsPerRack": 1,
+    "startCoins": 0
   },
   "hand": {
     "racksPerHand": 5,
@@ -13,12 +14,28 @@
     "byLength": { "3": 1, "4": 1, "5": 2, "6": 3, "7": 4 },
     "perLetterOver7": 1
   },
-  "targets": {
-    "note": "Round r, hand h: first * roundGrowth^(r-1) * handStep^(h-1). Placeholder curve until the tuning milestone.",
-    "first": 60,
-    "roundGrowth": 1.5,
-    "handStep": 1.25,
+  "run": {
+    "note": "Each round is targetHandsPerRound target hands, then one duel.",
     "rounds": 8,
     "targetHandsPerRound": 2
+  },
+  "targets": {
+    "note": "Set from a simulation of 1,000 runs by an average player (picks the 80th-percentile word, extends stack patterns, buys upgrades and modifiers). The list holds the 16 target hands in play order; it wins over the curve below. That player wins about 1 run in 4.",
+    "list": [45, 48, 70, 90, 115, 125, 135, 145, 155, 165, 170, 180, 185, 195, 205, 215],
+    "first": 60,
+    "roundGrowth": 1.5,
+    "handStep": 1.25
+  },
+  "coins": {
+    "targetWin": [4, 5],
+    "perUnusedRedraw": 1,
+    "duelWin": 8,
+    "marginPerTenPercent": 1,
+    "marginCap": 5
+  },
+  "opponents": {
+    "note": "Opponents level every pattern by levelPerRound each round (rounded down), so late duels keep pace with a shopping player.",
+    "levelPerRound": 0.5,
+    "multPerRound": 0
   }
 }

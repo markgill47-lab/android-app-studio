@@ -1,0 +1,21 @@
+{
+  "note": "Modifiers. Each one names a hook and an effect. A new modifier that reuses an effect needs only a new entry here. The player holds at most shop.json maxModifiers.",
+  "modifiers": [
+    { "id": "vowel_movement", "name": "Vowel Movement", "text": "Vowel tiles score double chips",
+      "hook": "onRackScore", "effect": "chipFactor", "letters": "AEIOU", "factor": 2, "price": 6 },
+    { "id": "rare_air", "name": "Rare Air", "text": "+2 multiplier for each J, Q, X or Z in the word",
+      "hook": "onRackScore", "effect": "multPerLetter", "letters": "JQXZ", "amount": 2, "price": 5 },
+    { "id": "gerund", "name": "Gerund", "text": "Words that end in ING score twice",
+      "hook": "onRackScore", "effect": "scoreFactor", "suffix": "ING", "factor": 2, "price": 5 },
+    { "id": "short_stack", "name": "Short Stack", "text": "Words of exactly 3 letters get +3 multiplier",
+      "hook": "onRackScore", "effect": "multForLength", "min": 3, "max": 3, "amount": 3, "price": 5 },
+    { "id": "second_opinion", "name": "Second Opinion", "text": "+1 discard per rack",
+      "hook": "onDraw", "effect": "playerValue", "key": "discardsPerRack", "amount": 1, "price": 6 },
+    { "id": "poetic_license", "name": "Poetic License", "text": "Once per hand, one word that is not in the list can lock and score its chips",
+      "hook": "onLockAttempt", "effect": "acceptInvalid", "perHand": 1, "price": 7 },
+    { "id": "tall_order", "name": "Tall Order", "text": "The Ladder pattern also counts words of equal length",
+      "hook": "onStackScore", "effect": "ladderAllowsEqual", "price": 6 },
+    { "id": "spare_change", "name": "Spare Change", "text": "+1 coin for each tile left on the rack at the end of a hand",
+      "hook": "onHandEnd", "effect": "coinsPerTileLeft", "amount": 1, "price": 4 }
+  ]
+}
