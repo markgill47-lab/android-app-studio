@@ -1,0 +1,24 @@
+{
+  "note": "Word patterns fire on onRackScore and add to the rack multiplier. Stack patterns fire on onStackScore and multiply the hand score. Each level above 1 adds perLevel to every bonus.",
+  "patterns": [
+    { "id": "double", "name": "Double", "scope": "word", "hook": "onRackScore", "effect": "adjacentPair",
+      "rule": "Two identical letters side by side", "bonus": 1, "perLevel": 1 },
+    { "id": "bookend", "name": "Bookend", "scope": "word", "hook": "onRackScore", "effect": "firstEqualsLast",
+      "rule": "The first and last letters match", "bonus": 2, "perLevel": 1 },
+    { "id": "lowball", "name": "Lowball", "scope": "word", "hook": "onRackScore", "effect": "allTilesWorth", "value": 1,
+      "rule": "Every tile in the word is worth 1", "bonus": 2, "perLevel": 1 },
+    { "id": "fullrack", "name": "Full Rack", "scope": "word", "hook": "onRackScore", "effect": "usesWholeRack",
+      "rule": "The word uses every tile on the rack", "bonus": 3, "perLevel": 1 },
+    { "id": "palindrome", "name": "Palindrome", "scope": "word", "hook": "onRackScore", "effect": "palindrome",
+      "rule": "The word reads the same both ways", "bonus": 4, "perLevel": 1 },
+
+    { "id": "column", "name": "Column", "scope": "stack", "hook": "onStackScore", "effect": "column",
+      "rule": "The same letter in the same position in 3, 4 or 5 words", "runs": { "3": 1.5, "4": 2, "5": 3 }, "perLevel": 0.5 },
+    { "id": "chain", "name": "Chain", "scope": "stack", "hook": "onStackScore", "effect": "chain",
+      "rule": "Each word starts with the last letter of the word above", "runs": { "3": 1.5, "4": 2, "5": 3 }, "perLevel": 0.5 },
+    { "id": "ladder", "name": "Ladder", "scope": "stack", "hook": "onStackScore", "effect": "ladder",
+      "rule": "Each word is longer than the word above", "runs": { "3": 1.5, "4": 2, "5": 3 }, "perLevel": 0.5 },
+    { "id": "acrostic", "name": "Acrostic", "scope": "stack", "hook": "onStackScore", "effect": "acrostic",
+      "rule": "The first letters of all five words spell a word", "runs": { "5": 4 }, "perLevel": 1 }
+  ]
+}

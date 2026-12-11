@@ -1,0 +1,16 @@
+{
+  "note": "The starting bag: 50 tiles, 40 percent vowels. Values follow scarcity. No blanks; a blank is a shop item.",
+  "tiles": [
+    { "letters": "EEEEEE", "value": 1 },
+    { "letters": "AAAA", "value": 1 },
+    { "letters": "IIII", "value": 1 },
+    { "letters": "OOOO", "value": 1 },
+    { "letters": "UU", "value": 2 },
+    { "letters": "TTTNNNRRR", "value": 1 },
+    { "letters": "SSLLDD", "value": 2 },
+    { "letters": "GHCMPB", "value": 3 },
+    { "letters": "FWYKV", "value": 4 },
+    { "letters": "JX", "value": 8 },
+    { "letters": "QZ", "value": 10 }
+  ]
+}

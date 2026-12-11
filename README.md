@@ -40,5 +40,11 @@ throwaway debug key, which installs fine but cannot be updated in place.
   computer's black onyx ones on a 7 by 6 walnut board, and get four in a row
   first. Bouncing drops, a glowing winning line, synthesized sound, and an
   easy, medium or hard opponent.
+- `apps/wordhoard` is Wordhoard: a roguelike word game. Spell five words
+  from a rack of letter tiles to build a stack, score chips times a
+  multiplier, and beat a rising target. Patterns across the stack (Column,
+  Chain, Ladder, Acrostic) multiply the whole hand. Offline, with the public
+  domain ENABLE word list inside the app. The rules, tiles and patterns are
+  JSON files under `src/main/assets/content`.
 - `apps/` holds one module per app. Each one builds its own APK.
 - `CLAUDE.md` tells a Claude Code session how to add an app and cut a release.

@@ -1,0 +1,24 @@
+{
+  "note": "Starting values for tuning. The engine reads every number here, none is in code.",
+  "player": {
+    "rackSize": 7,
+    "redrawsPerHand": 1,
+    "discardsPerRack": 1
+  },
+  "hand": {
+    "racksPerHand": 5,
+    "minWordLength": 3
+  },
+  "lengthMultiplier": {
+    "byLength": { "3": 1, "4": 1, "5": 2, "6": 3, "7": 4 },
+    "perLetterOver7": 1
+  },
+  "targets": {
+    "note": "Round r, hand h: first * roundGrowth^(r-1) * handStep^(h-1). Placeholder curve until the tuning milestone.",
+    "first": 60,
+    "roundGrowth": 1.5,
+    "handStep": 1.25,
+    "rounds": 8,
+    "targetHandsPerRound": 2
+  }
+}
